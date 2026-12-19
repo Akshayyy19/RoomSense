@@ -1,0 +1,24 @@
+# Secrets & environment variables
+.env
+*.env
+!.env.example
+
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local SQLite database & uploaded media storage
+backend/data/
+backend/storage/
+
+# Node.js dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
